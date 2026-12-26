@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#07141b">
+  <title>Neon District — After Hours</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="game" aria-label="Neon District open-world game"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">N<span>D</span></span><div><strong>NEON DISTRICT</strong><small>AFTER HOURS <i>•</i> FREE ROAM</small></div></div>
+      <div class="district-tag"><span class="live-dot"></span><span id="district-name">PALM HEIGHTS</span><b> / </b><span id="clock">23:48</span></div>
+      <div class="wanted" id="wanted" aria-label="Police heat"><span class="wanted-label">HEAT</span><span class="stars"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></span></div>
+    </header>
+    <section class="mission-card" id="mission-card">
+      <div class="mission-icon">✦</div><div><small>TONIGHT'S RUN <span>01 / 03</span></small><strong id="objective">Pick up the night parcel</strong><div class="mission-progress"><i id="mission-progress"></i></div></div>
+      <div class="mission-distance" id="mission-distance">—<small>M</small></div>
+    </section>
+    <section class="vehicle-card" id="vehicle-card"><div class="vehicle-top"><span class="vehicle-icon">◈</span><div><small>YOUR RIDE</small><strong id="vehicle-name">NO VEHICLE</strong></div><span class="gear" id="gear">—</span></div><div class="speed-row"><strong id="speed">000</strong><span>KM/H</span><div class="speed-track"><i id="speed-fill"></i></div></div></section>
+    <section class="map-panel"><canvas id="minimap" width="180" height="180"></canvas><div class="map-label">DISTRICT MAP <span>↗ N</span></div></section>
+    <section class="toast" id="toast"><span>✦</span><p></p></section>
+    <footer class="bottom-hud"><div class="health"><span class="health-symbol">♥</span><div class="health-track"><i id="health-fill"></i></div><small id="health-text">100</small></div><div class="controls-hint"><kbd>WASD</kbd> DRIVE <kbd>SPACE</kbd> HANDBRAKE <kbd>E</kbd> EXIT / ENTER <kbd>M</kbd> MAP</div><div class="cash"><small>WALLET</small><strong id="cash">$ 1,250</strong></div></footer>
+    <div class="map-overlay" id="map-overlay"><div class="map-overlay-title"><span>NEON DISTRICT</span><button id="close-map">CLOSE <kbd>M</kbd></button></div><canvas id="bigmap" width="900" height="700"></canvas><p>THE CITY IS YOURS. FIND A RIDE, RUN THE STREETS, SHAKE THE HEAT.</p></div>
+    <div class="start-screen" id="start-screen"><div class="start-content"><div class="eyebrow"><span></span> A CITY THAT NEVER SLEEPS</div><h1>NEON<br><em>DISTRICT</em></h1><p class="start-sub">The night is young. The streets are yours.</p><div class="start-details"><div><b>01</b><span>EXPLORE A LIVING CITY</span></div><div><b>02</b><span>FIND A RIDE & HIT THE ROAD</span></div><div><b>03</b><span>MAKE SOME NOISE. LOSE THE HEAT.</span></div></div><button id="start-button">ENTER THE CITY <span>↗</span></button><div class="start-controls">WASD / ARROWS TO MOVE <i>•</i> E TO ENTER CARS <i>•</i> M FOR MAP</div></div><div class="start-side"><div class="sun-mark">ND</div><span>VICE CITY<br>METRO AREA</span><small>25° 46' 12.4" N<br>80° 11' 31.7" W</small></div></div>
+    <div class="touch-controls" id="touch-controls"><div class="stick" id="stick"><i></i></div><div class="touch-actions"><button id="touch-enter">E<br><small>ENTER</small></button><button id="touch-brake">Ⅱ<br><small>BRAKE</small></button><button id="touch-map">⌖<br><small>MAP</small></button></div></div>
+    <div class="pause-badge" id="pause-badge">PAUSED <small>PRESS ESC TO RESUME</small></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
